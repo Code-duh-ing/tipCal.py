@@ -1,0 +1,10 @@
+""" Create program to calculate tip % on a dinner bill. """
+
+# bill amount
+bill = float(input("Enter bill total: "))
+
+# tip %
+tip = float(input("Enter tip as %: "))
+percent = tip / 100
+
+print(f"{bill:.2f} * {tip:.2f}%
